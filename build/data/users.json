@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Smith",
+    "email": "alice.smith@example.com",
+    "address": "123 Main St, Springfield",
+    "phone": "+1-555-1234"
+  },
+  {
+    "id": 2,
+    "name": "Bob Johnson",
+    "email": "bob.johnson@example.com",
+    "address": "456 Oak Ave, Metropolis",
+    "phone": "+1-555-5678"
+  },
+  {
+    "id": 3,
+    "name": "Carol Lee",
+    "email": "carol.lee@example.com",
+    "address": "789 Pine Rd, Gotham",
+    "phone": "+1-555-9012"
+  },
+  {
+    "id": 4,
+    "name": "David Kim",
+    "email": "david.kim@example.com",
+    "address": "321 Maple St, Star City",
+    "phone": "+1-555-3456"
+  },
+  {
+    "id": 5,
+    "name": "Eva Brown",
+    "email": "eva.brown@example.com",
+    "address": "654 Cedar Ave, Central City",
+    "phone": "+1-555-7890"
+  },
+  {
+    "id": 6,
+    "name": "Feras Nawafleh",
+    "email": "feras.nawafleh@intalio.com",
+    "address": "Abu Dhabi, UAE",
+    "phone": "+971585090269"
+  },
+  {
+    "id": 7,
+    "name": "feras",
+    "email": "feras@email.com",
+    "address": "AD",
+    "phone": "123123123"
+  },
+  {
+    "id": 8,
+    "name": "Jessica Ramirez",
+    "email": "jessica.ramirez82@gmail.com",
+    "address": "1427 Willowbrook Lane, Austin, TX 78758",
+    "phone": "(512) 555-2378"
+  },
+  {
+    "id": 9,
+    "name": "Jessica M. Turner",
+    "email": "jessica.turner84@gmail.com",
+    "address": "4821 Willowbrook Ave, Apt 3B, Columbus, OH 43214",
+    "phone": "(614) 555-2378"
+  },
+  {
+    "id": 10,
+    "name": "Jessica M. Turner",
+    "email": "jessica.turner82@gmail.com",
+    "address": "1842 Willowbrook Lane, Apt 3B, Columbus, OH 43215",
+    "phone": "(614) 555-2374"
+  },
+  {
+    "id": 11,
+    "name": "Jessica M. Turner",
+    "email": "jessica.turner82@gmail.com",
+    "address": "1842 Willowbrook Lane, Apt 5B, Columbus, OH 43215",
+    "phone": "(614) 555-2378"
+  },
+  {
+    "id": 12,
+    "name": "Jessica M. Turner",
+    "email": "jessica.turner84@gmail.com",
+    "address": "4821 Willowbrook Ave, Apt 3B, Columbus, OH 43214",
+    "phone": "(614) 555-2379"
+  },
+  {
+    "id": 13,
+    "name": "Jessica Ramirez",
+    "email": "jessica.ramirez82@gmail.com",
+    "address": "4182 Willowbrook Lane, Austin, TX 78745",
+    "phone": "(512) 555-2378"
+  },
+  {
+    "id": 14,
+    "name": "Jessica Ramirez",
+    "email": "jessica.ramirez82@gmail.com",
+    "address": "1842 Willowbrook Lane, Austin, TX 78745",
+    "phone": "(512) 555-2378"
+  }
+]

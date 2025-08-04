@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Smith",
+    "email": "alice.smith@example.com",
+    "address": "123 Main St, Springfield",
+    "phone": "+1-555-1234"
+  },
+  {
+    "id": 2,
+    "name": "Bob Johnson",
+    "email": "bob.johnson@example.com",
+    "address": "456 Oak Ave, Metropolis",
+    "phone": "+1-555-5678"
+  },
+  {
+    "id": 3,
+    "name": "Carol Lee",
+    "email": "carol.lee@example.com",
+    "address": "789 Pine Rd, Gotham",
+    "phone": "+1-555-9012"
+  },
+  {
+    "id": 4,
+    "name": "David Kim",
+    "email": "david.kim@example.com",
+    "address": "321 Maple St, Star City",
+    "phone": "+1-555-3456"
+  },
+  {
+    "id": 5,
+    "name": "Eva Brown",
+    "email": "eva.brown@example.com",
+    "address": "654 Cedar Ave, Central City",
+    "phone": "+1-555-7890"
+  },
+  {
+    "id": 6,
+    "name": "Feras Nawafleh",
+    "email": "feras.nawafleh@intalio.com",
+    "address": "Abu Dhabi, UAE",
+    "phone": "+971585090269"
+  },
+  {
+    "id": 7,
+    "name": "feras",
+    "email": "feras@email.com",
+    "address": "AD",
+    "phone": "123123123"
+  }
+]
